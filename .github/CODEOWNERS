@@ -1,0 +1,7 @@
+# CODEOWNERS
+#
+# GitHub will use the first matching pattern.
+# This sets @introidx as the default reviewer/owner for everything in the repo.
+
+* @introidx
+
